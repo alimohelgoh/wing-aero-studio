@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Wing Aero Studio: design and screening of multi-element Formula Student wings in ground effect"
+version: 2.2.0
+date-released: 2026-12-06
+authors:
+  - family-names: Elgohary
+    given-names: Ali
+    affiliation: "Mechanical Power Engineering Department, Tanta University, Tanta, Egypt"
+    orcid: "https://orcid.org/0009-0005-0311-1069"
+license: MIT
+repository-code: "https://github.com/alimohelgoh/wing-aero-studio"
+keywords:
+  - multi-element wing
+  - ground effect
+  - panel method
+  - boundary layer
+  - aerodynamics
+  - Formula Student
