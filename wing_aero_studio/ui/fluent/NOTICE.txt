@@ -1,0 +1,1 @@
+Icons: Fluent UI System Icons, Copyright (c) 2020 Microsoft Corporation, MIT License.
