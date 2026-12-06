@@ -1,0 +1,10 @@
+# Never commit licence-signing keys or issued licences
+*.pem
+*private*
+license_manager/
+
+# Build and cache output
+__pycache__/
+*.pyc
+build/
+dist/
